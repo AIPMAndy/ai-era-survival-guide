@@ -211,6 +211,68 @@ body .contact-dialog{color:#183a37}
 #roles .filter-chip,#role-reset{min-height:44px;font-size:14px}
 #role-reset{border:1px solid var(--type);border-radius:2px;cursor:pointer}
 
+/* The worksheet inherits the handbook's ink, paper, type and accent. */
+.desk button#take-open {
+  grid-column:1/-1;position:relative;width:100%;min-height:46px;justify-content:space-between;
+  border-radius:0;border-block-start:1px solid color-mix(in srgb,currentColor 24%,transparent);
+  font:650 15px/1.45 var(--bodyface);text-align:left;text-wrap:balance;
+  color:var(--inkmark);background:transparent;cursor:pointer;margin-top:8px;padding:12px 3px
+}
+.desk button#take-open:after{content:'核对 3 项';font:12px var(--codeface);letter-spacing:.03em;white-space:nowrap}
+html:lang(en) .desk button#take-open:after{content:'3 checks'}
+.desk button#take-open:hover{text-decoration:underline;text-underline-offset:4px}
+.desk button#take-open:focus-visible{outline:2px solid currentColor!important;outline-offset:-2px;box-shadow:none}
+#take-home {font:500 16px/1.6 var(--bodyface);color:var(--type);background:var(--sheet);
+  padding-block:clamp(24px,4vw,58px);border-top:1px solid var(--hair);scroll-margin-top:76px;overflow-wrap:anywhere}
+#take-home[hidden],#take-home [hidden]{display:none!important}
+#take-home *{box-sizing:border-box}
+#take-home :is(h2,h3,p,form,details){margin:0;padding:0;border:0;background:none;color:inherit;box-shadow:none;max-width:none}
+#take-home .take-layout{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:clamp(28px,7vw,100px)}
+#take-home .take-intro{padding-inline-end:12px}
+#take-home .take-edition{color:var(--inkmark);font:600 13px/1.6 var(--codeface);letter-spacing:.065em}
+#take-home h2{font:650 clamp(27px,3vw,46px)/1.2 var(--bookface);letter-spacing:-.035em;text-wrap:balance;margin:14px 0}
+#take-home h3{font:650 20px/1.4 var(--bodyface)}
+#take-home :is(p,#take-example){font:500 16px/1.66 var(--bodyface);white-space:pre-line;color:var(--book-muted)}
+#take-home .take-row,#take-home .take-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#take-home #take-progress{font:600 14px/1.5 var(--codeface);color:var(--inkmark)}
+#take-home .take-checks{margin:14px 0 20px;border-bottom:1px solid var(--hair)}
+#take-home .take-checks label{display:flex;min-height:52px;align-items:flex-start;border-top:1px solid var(--hair);padding-block:13px;gap:14px;cursor:pointer}
+#take-home label{font:500 16px/1.55 var(--bodyface);color:var(--type);margin:0}
+#take-home input[type=checkbox]{position:static;display:block;opacity:1;flex:none;width:20px;height:20px;min-height:0;appearance:auto;accent-color:var(--inkmark);margin:2px 0 0;cursor:pointer}
+#take-home :is(button,a){min-height:44px;padding:10px 15px;font:640 14px/1.45 var(--bodyface);border:1px solid var(--hair);border-radius:var(--edges,6px);color:var(--inkmark);cursor:pointer;background:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;white-space:normal}
+#take-home .take-actions{justify-content:flex-start}
+#take-home :is(.take-main,#take-consult){color:var(--inverse);background:var(--inkmark);border-color:var(--inkmark)}
+#take-home #take-back{border:0;padding:7px 0;margin-top:10px}
+#take-home :is(button,a,summary):hover{text-decoration:underline;text-underline-offset:4px}
+#take-home #take-safe,#take-home .take-info p{font-size:14px;margin-top:12px}
+#take-home #take-shared{background:color-mix(in srgb,var(--inkmark) 9%,transparent);color:var(--type);border-left:3px solid var(--inkmark);padding:10px 14px;margin-bottom:22px;font-size:15px}
+#take-home #take-ask{margin-top:26px;border-top:1px solid var(--hair);border-radius:0}
+#take-home summary{display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;cursor:pointer;min-height:54px;padding:14px 0;list-style:none;color:var(--inkmark);font:640 16px/1.5 var(--bodyface)}
+#take-home summary::-webkit-details-marker{display:none}
+#take-home summary:after{content:'+';margin-left:auto;font:22px/1 var(--bodyface)}
+#take-home details[open] summary:after{content:'−'}
+#take-home #take-scope{color:var(--book-muted);font-weight:500;font-size:14px}
+#take-home #take-ask .take-layout{margin-top:16px}
+#take-home textarea{display:block;width:100%;min-height:74px;resize:vertical;margin:7px 0 16px;padding:12px 14px;color:var(--type);border-radius:6px;border:1px solid var(--book-muted);background:var(--sheet);font:500 16px/1.5 var(--bodyface)}
+#take-home :is(input,textarea,button,summary,a,[tabindex]){scroll-margin-block:95px 24px}
+#take-home :is(button,summary,input,textarea,a,[tabindex]):focus-visible{outline:2px solid var(--inkmark)!important;outline-offset:3px;box-shadow:none}
+#take-home #take-error:not(:empty){color:var(--inkmark);font-weight:650;padding:0 0 14px}
+#take-home #take-note{color:var(--type);border-inline-start:3px solid var(--inkmark);padding:6px 16px;margin:20px 0;user-select:all}
+#take-home #take-out .take-actions{margin-top:16px}
+@media(max-width:820px){
+  #take-home .take-layout{grid-template-columns:minmax(0,1fr);gap:18px}
+  #take-home #take-scope{order:3;width:100%}
+  #take-home .take-intro{padding:0}
+  #take-home{scroll-margin-top:64px;padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+}
+@media(max-width:500px){
+  #take-home .take-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #take-home #take-share{grid-column:1/-1}
+  #take-home :is(button,a){padding:10px}
+  .desk button#take-open{font-size:14px}
+}
+
+
 /* Guided exercise and return links in the English edition */
 #field-index a.try-check,#exercises a.to-index,#exercises .end-index {
   color:var(--inkmark);text-decoration:underline;text-underline-offset:4px;min-height:44px
@@ -325,6 +387,59 @@ html:lang(en) #field-index {padding-bottom:0}
     </div>
   </div>
 </div>
+  </section>
+  <section id="take-home" aria-labelledby="take-name" hidden>
+    <div class="book-in">
+      <p id="take-shared" hidden></p>
+      <div class="take-layout">
+        <div class="take-intro">
+          <div class="take-edition"><span id="take-type"></span><span aria-hidden="true"> / </span>ANDY</div>
+          <h2 id="take-name" tabindex="-1"></h2>
+          <p id="take-example"></p>
+          <button id="take-back" type="button" data-word="back"></button>
+        </div>
+        <div class="take-work">
+          <div class="take-row"><h3 data-word="check"></h3><span role="status" id="take-progress"></span></div>
+          <div class="take-checks">
+            <label><input type="checkbox"><span></span></label>
+            <label><input type="checkbox"><span></span></label>
+            <label><input type="checkbox"><span></span></label>
+          </div>
+          <div class="take-actions">
+            <button type="button" id="take-copy" class="take-main" data-word="copy"></button>
+            <button type="button" id="take-save" data-word="save"></button>
+            <button type="button" id="take-share" aria-describedby="take-safe" data-word="share"></button>
+          </div>
+          <p id="take-safe" data-word="safe"></p>
+        </div>
+      </div>
+      <details id="take-ask">
+        <summary><span data-word="prepare"></span><span id="take-scope"></span></summary>
+        <div class="take-layout">
+          <div class="take-info">
+            <h3 data-word="fit"></h3>
+            <p data-word="offer"></p>
+            <p data-word="privacy"></p>
+          </div>
+          <form id="take-form" method="dialog" novalidate autocomplete="off">
+            <label for="take-goal" data-word="goal"></label>
+            <textarea id="take-goal" rows="2" required minlength="6" maxlength="160" aria-describedby="take-error"></textarea>
+            <label for="take-issue" data-word="issue"></label>
+            <textarea id="take-issue" rows="2" required minlength="6" maxlength="160" aria-describedby="take-error"></textarea>
+            <p id="take-error" role="alert"></p>
+            <button type="submit" class="take-main" data-word="make"></button>
+            <div id="take-out" hidden>
+              <p id="take-note" tabindex="-1"></p>
+              <p data-word="next"></p>
+              <div class="take-actions">
+                <button type="button" id="take-copy-note" data-word="copyNote"></button>
+                <a id="take-consult" href="https://metaver.vip/services#consult" target="_blank" rel="noopener noreferrer" data-word="go"></a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </details>
+    </div>
   </section>
   <div class="colophon" id="andy-links">
     <div class="book-in">
@@ -509,12 +624,7 @@ html:lang(en) #field-index {padding-bottom:0}
     if (!menu.hidden && !one('.book-bar').contains(e.target)) openMenu(false);
   });
   matchMedia('(min-width:1024px)').addEventListener('change', () => openMenu(false));
-  one('.book-share').addEventListener('click', () => {
-    const address = new URL(document.querySelector('link[rel="canonical"]').href);
-    current.forEach((value,key) => address.searchParams.set(key,value));
-    address.searchParams.set('lang', t('zh','en'));
-    copy(address.href,t('已复制分享链接','Share link copied'));
-  });
+  one('.book-share').addEventListener('click', () => takeaway.share());
   all('[data-lesson-copy]').forEach(button => button.addEventListener('click', () => {
     copy(button.closest('.practice').querySelector('p').innerText);
   }));
@@ -735,6 +845,7 @@ html:lang(en) #field-index {padding-bottom:0}
     });
     one('#responsibility').textContent = t(profiles[index][1],profiles[index][3]);
     one('#role-open').href = 'article.html#role-' + occupations.value;
+    takeaway.update();
   }
   occupations.addEventListener('change',renderTask);
   const roleCount = one('#roleCount');
@@ -822,6 +933,188 @@ html:lang(en) #field-index {padding-bottom:0}
     });
   });
 
+  // Only public, enumerated examples go into URLs. Notes and checkmarks stay in memory.
+  const takeaway=(() => {
+    const edition="ai-era-survival-guide";
+    const text=selector=>one(selector).textContent.trim();
+    const shared=params.get('via')==='example';
+    const origin=shared?'example':document.referrer.startsWith('https://aipmandy.github.io/FreeKit/')?'freekit':document.referrer?'referral':'direct';
+    const recorded=new Set();
+    function metric(name){
+      if(recorded.has(name))return;
+      recorded.add(name);
+      const key='freekit.'+edition+'.'+origin+'.'+name;
+      try{sessionStorage.setItem(key,String((Number(sessionStorage.getItem(key))||0)+1))}catch{}
+      document.dispatchEvent(new CustomEvent('freekit:handbook',{detail:{edition,origin,name,language:t('zh','en')}}));
+    }
+    function sampleURL(){
+      const address=new URL(one('link[rel="canonical"]').href);
+      current.forEach((value,key)=>address.searchParams.set(key,value));
+      address.searchParams.set('lang',t('zh','en'));
+      address.searchParams.set('via','example');
+      address.hash='take-home';
+      return address.href;
+    }
+    function selection(){
+      const label = profiles[occupations.selectedIndex];
+      return [t(label[0],label[2]), text('#responsibility')];
+    }
+    function steps(){
+      return [
+        t("挑一份去掉姓名和客户信息的旧材料，写清期望得到的草稿。", "Pick a past example, remove names and client details, and define the draft you need."),
+        t("让 AI 起草一版。圈出缺少证据、需要业务判断的部分。", "Ask for a first draft. Mark unsupported claims and decisions that need your judgment."),
+        t("把你亲自修正的一处差异写成面试时讲得清楚的工作案例。", "Turn one correction you made into a short example you can explain in an interview.")
+      ];
+    }
+    const sheet=one('#take-home');
+    // Keep classic handbook controls usable if the browser still has an earlier page.
+    if(!sheet)return {begin(){},update(){},share:()=>copy(sampleURL())};
+    const open=document.createElement('button');
+    open.id='take-open';
+    open.type='button';
+    open.setAttribute('aria-expanded','false');
+    open.setAttribute('aria-controls','take-home');
+    one(".desk .directory").append(open);
+    const get=id=>sheet.querySelector('#take-'+id);
+    const boxes=Array.from(sheet.querySelectorAll('input[type="checkbox"]'));
+    const draftFields=[get('goal'),get('issue')];
+    let previous,missing=false;
+    const name=()=>t("岗位分工单", "Role handoff");
+    const topic=()=>t("岗位转型与个人判断", "Changing roles and retaining judgment");
+    function sum(){
+      const count=boxes.filter(b=>b.checked).length;
+      get('progress').textContent=count===3?t('已核对 3 项','All 3 checked'):t('已核对 ','Checked ')+count+' / 3';
+      if(count===3)metric('checklist_complete');
+    }
+    function asText(){
+      return [name()+' · '+text('#take-name'),text('#take-example'),'',
+        ...steps().map((line,i)=>(boxes[i].checked?'[x] ':'[ ] ')+line),
+        '',t('公开练习链接','Public exercise link'),sampleURL(),'Andy · FreeKit'].join('\n');
+    }
+    function clearDraft(){
+      get('error').textContent='';
+      draftFields.forEach(el=>el.removeAttribute('aria-invalid'));
+      get('out').hidden=true;
+      get('note').textContent='';
+    }
+    function update(){
+      const key=JSON.stringify([...current]);
+      if(key!==previous){
+        boxes.forEach(el=>el.checked=false);
+        if(previous!==undefined)missing=false;
+        previous=key;
+      }
+      clearDraft();
+      open.textContent=t("生成岗位分工单", "Make a handoff plan")+'  ↓';
+      const [title,body]=selection();
+      get('name').textContent=title;
+      get('example').textContent=body;
+      get('type').textContent=name();
+      get('scope').textContent=topic();
+      const labels={
+        back: t("↑ 返回任务", "↑ Back to task"),
+        check: t("交付前核对", "Before you hand it over"),
+        copy: t("复制记录", "Copy review"),
+        save: t("下载 TXT", "Save TXT"),
+        share: t("复制公开练习链接", "Copy exercise link"),
+        safe: t("链接只打开公开示例，不含你的输入、勾选和咨询草稿。", "Links open a public example. Your inputs, checks and consultation draft stay private."),
+        prepare: t("带着结果咨询 Andy", "Discuss your work with Andy"),
+        fit: t("单次咨询前，先写清问题", "Plan a one-time consultation"),
+        offer: t("如果还不确定下一步怎么做，可把目标和难点整理好，再到个人官网咨询。是否适合、费用、时长和交付范围由双方事先确认。", "If you need help deciding what to do next, prepare a question for Andy. Confirm fit, fees, duration and scope before booking."),
+        privacy: t("这里只生成草稿，不联网提交。请隐去姓名、客户信息和内部数据。", "This draft stays on this page. Leave out names, client details and confidential data."),
+        goal: t("你希望做出什么？（6–160 字）", "What do you want to achieve? (6–160 characters)"),
+        issue: t("试过什么，卡在哪里？（6–160 字）", "What have you tried and where are you stuck? (6–160 characters)"),
+        make: t("生成咨询草稿", "Prepare draft"),
+        next: t("还未发送。复制后到官网选择单次咨询，粘贴到需求栏，确认再提交。", "Nothing has been sent. Copy the draft, select a one-time consultation on the Chinese form, paste it into the request field and review it before submitting."),
+        copyNote: t("复制草稿", "Copy draft"),
+        go: t("前往官网预约 ↗", "Open form (ZH) ↗")
+      };
+      sheet.querySelectorAll('[data-word]').forEach(el=>{el.textContent=labels[el.dataset.word]});
+      steps().forEach((line,i)=>boxes[i].nextElementSibling.textContent=line);
+      get('shared').hidden=!shared;
+      get('shared').textContent=missing ?
+        t('原示例已变更，已打开当前可用的练习。','That example has changed. You can use the current exercise instead.') :
+        t('这是公开练习。请按你自己的情况核对。','This is a public exercise. Make your own checks below.');
+      sum();
+    }
+    function reveal(focus){
+      sheet.hidden=false;
+      open.setAttribute('aria-expanded','true');
+      if(focus){
+        get('name').focus({preventScroll:true});
+        sheet.scrollIntoView({block:'start'});
+        metric('sheet_open');
+      }
+    }
+    function begin(){
+      metric('visit');
+      if(shared||location.hash==='#take-home'){
+        missing=shared && ([...current].some(([key,value])=>params.get(key)!==value) ||
+          [...params.keys()].some(key=>!current.has(key)&&key!=='lang'&&key!=='via'&&!key.startsWith('utm_')));
+        update();
+        reveal(false);
+        if(shared)metric('shared_open');
+      }
+    }
+    open.addEventListener('click',()=>reveal(true));
+    get('back').addEventListener('click',()=>{
+      sheet.hidden=true;
+      open.setAttribute('aria-expanded','false');
+      open.focus({preventScroll:true});
+      open.scrollIntoView({block:'center'});
+    });
+    boxes.forEach(box=>box.addEventListener('change',sum));
+    async function copyHere(value,msg,event){
+      await copy(value,msg);
+      if(manual.open)return;
+      metric(event);
+      if(event==='result_copy' && boxes.every(b=>b.checked) && value===asText())metric('review_activated');
+    }
+    get('copy').addEventListener('click',()=>copyHere(asText(),t('已复制核对记录','Review copied'),'result_copy'));
+    get('save').addEventListener('click',()=>{
+      try{
+        const temp=URL.createObjectURL(new Blob(['\uFEFF',asText()],{type:'text/plain;charset=utf-8'}));
+        const file=document.createElement('a');
+        file.download=edition+'-'+t('核对记录','review')+'.txt';
+        file.href=temp;
+        sheet.append(file);file.click();file.remove();
+        setTimeout(()=>URL.revokeObjectURL(temp),4000);
+        metric('download_requested');
+        say(t('已请求下载。若未保存，请复制记录。','Download requested. You can also copy the review.'));
+      }catch{say(t('浏览器无法下载，请使用复制。','Download unavailable. Use Copy instead.'))}
+    });
+    async function share(){
+      await copyHere(sampleURL(),t('已复制公开示例链接','Public example link copied'),'share_link_copy');
+    }
+    get('share').addEventListener('click',share);
+    get('ask').addEventListener('toggle',()=>{if(get('ask').open)metric('consult_open')});
+    draftFields.forEach(field=>field.addEventListener('input',clearDraft));
+    get('form').addEventListener('submit',e=>{
+      e.preventDefault();
+      clearDraft();
+      const bad=draftFields.find(el=>el.value.trim().length<6);
+      if(bad){
+        bad.setAttribute('aria-invalid','true');
+        get('error').textContent=t('请把目标和卡点各写满 6 个字符。','Use at least six characters each for your goal and obstacle.');
+        bad.focus();
+        return;
+      }
+      const [goal,issue]=draftFields.map(el=>el.value.trim());
+      get('note').textContent=[t('希望单次咨询','One-time consultation request')+' · '+topic(),
+        t('我用过的练习','Exercise')+' · '+name()+' / '+edition,
+        t('入口','Source')+' · '+({example:t('分享练习','Public exercise'),freekit:'FreeKit',referral:t('外部链接','Referral'),direct:t('直接访问','Direct')})[origin],
+        t('希望达成','Goal')+' · '+goal,t('目前的卡点','Obstacle')+' · '+issue,
+        t('请先确认是否适合、时间和费用。','Please confirm fit, availability and fees first.')].join('\n');
+      get('out').hidden=false;
+      get('note').focus();
+      metric('brief_ready');
+    });
+    get('copy-note').addEventListener('click',()=>copyHere(get('note').textContent,t('已复制，尚未发送','Copied. Nothing has been sent.'),'brief_copy'));
+    get('consult').addEventListener('click',()=>metric('consult_form_open_requested'));
+    return {begin,update,share};
+  })();
+
+
   const title = document.title;
   const desc = one('meta[name="description"]');
   const summary = desc.content;
@@ -831,6 +1124,10 @@ html:lang(en) #field-index {padding-bottom:0}
     lang.setAttribute('aria-label',t('EN · Switch to English','中文 · 切换到中文'));
     document.title = t(title,lang.dataset.title);
     desc.content = t(summary,lang.dataset.description);
+    for (const key of ['title','description']) {
+      const value = key==='title' ? document.title : desc.content;
+      all('meta[property="og:'+key+'"],meta[name="twitter:'+key+'"]').forEach(el=>{el.content=value});
+    }
     openMenu(false);
     all('[data-zh-label]').forEach(el => el.setAttribute('aria-label', t(el.dataset.zhLabel,el.dataset.enLabel)));
     renderTask();
@@ -848,6 +1145,7 @@ html:lang(en) #field-index {padding-bottom:0}
     localize();
   });
   localize();
+  takeaway.begin();
   if (location.hash) requestAnimationFrame(() => {
     const id = location.hash.slice(1);
     showTarget(id);
