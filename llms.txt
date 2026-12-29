@@ -4,12 +4,25 @@
 
 作者：AI酋长Andy（AI Chief Andy，GitHub https://github.com/AIPMAndy ，X https://x.com/AIPMAndy ，个人网站 https://metaver.vip/ ）
 
+## 只读练习 · 用 AI 起草周报，哪些材料能交给它？
+
+- [看简答与推导](https://aipmandy.github.io/ai-era-survival-guide/#worked-example) · [Worked example](https://aipmandy.github.io/ai-era-survival-guide/?lang=en#worked-example)
+- 模拟输入　手头有公开的版本说明和私人薪资表。周报发出前须由指定人员审批。
+- 预期输出　只用公开的版本说明起草周报，逐条注明出处，交给指定审核人确认。
+- 例外与边界　不读薪资表。出处不明的改动标为待核实，未获批准不发送。
+- [英文原题](https://aipmandy.github.io/ai-era-survival-guide/?lang=en#practice-check)　input = Public release notes · step = The named reviewer
+- [延伸阅读 · 资料安全检查单](https://aipmandy.github.io/ai-era-survival-guide/docs/14-security-and-compliance.html) · [原始资料 · docs/14-security-and-compliance.md](https://aipmandy.github.io/ai-era-survival-guide/docs/14-security-and-compliance.md)
+- 只读核对以上示例即可，无需登录或上传材料。浏览器可填英文原题，选 Check answer 查看反馈，再用 Start over 重试。缺项先补齐。链接只定位公开内容，没有提交接口。
+- Which files can I use to draft a weekly update? You have public release notes and a private payroll file. A named reviewer must approve the update. Use only the public release notes. Cite each change and give the draft to the named reviewer. Leave payroll out. Mark unsupported changes as unverified and do not send the draft.
+- Read the sample without signing in. To check it locally in a browser, open the English exercise, complete each field and select Check answer. Use Start over to retry. No account actions or uploads.
+
 ## Docs
 
+- [30 / 90 天职业选择练习](https://aipmandy.github.io/ai-era-survival-guide/prompts/12-career-plan.html)
 - [README](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/README.md): 项目说明（中文）
 - [GUIDE.md](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/GUIDE.md): 正文 Markdown
-- [article.html](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/article.html): 阅读全文
-- [series/index.html](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/series/index.html): 六册研究与资料
+- [article.html](https://aipmandy.github.io/ai-era-survival-guide/article.html): 阅读全文
+- [series/index.html](https://aipmandy.github.io/ai-era-survival-guide/series/): 六册研究与资料
 - [docs/SOURCES.md](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/docs/SOURCES.md): 数据与来源
 - [README_EN.md](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/README_EN.md): English README
 
@@ -20,5 +33,5 @@
 ## Optional
 
 - [Repository](https://github.com/AIPMAndy/ai-era-survival-guide)
-- [LICENSE](https://github.com/AIPMAndy/ai-era-survival-guide/blob/main/LICENSE)
+- [代码许可](https://aipmandy.github.io/ai-era-survival-guide/LICENSE-CODE) · [内容许可](https://aipmandy.github.io/ai-era-survival-guide/LICENSE-CONTENT)
 - [Author on GitHub](https://github.com/AIPMAndy)

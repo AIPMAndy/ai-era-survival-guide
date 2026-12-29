@@ -56,4 +56,4 @@
 
 **完成标准**：保存一页 [每周复盘](../templates/weekly-review.md)：实测结果、最大错误、下一项动作。不承诺七天改变人生。
 
-[继续 30 天](08-thirty-days.md) · [打开互动打卡网页](../index.html#challenge)
+[继续 30 天](08-thirty-days.md) · [打开互动打卡网页](../classic.html#challenge)

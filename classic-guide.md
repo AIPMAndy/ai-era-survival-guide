@@ -286,7 +286,7 @@ NIST 的 AI 风险管理框架及生成式 AI 专项指引，把可靠性、隐�
 
 ![七天、三十天、九十天的进阶安排](assets/07-roadmap.svg)
 
-[打开逐日详细步骤](docs/07-seven-days.md) · [可离线打卡网页](index.html#challenge)
+[打开逐日详细步骤](docs/07-seven-days.md) · [可离线打卡网页](classic.html#challenge)
 
 ### 七天执行教练 Prompt
 

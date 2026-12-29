@@ -338,6 +338,21 @@ html:lang(en) #field-index {padding-bottom:0}
 
 #roles .role-cat,#roles .role-count{color:#495b55}
 </style>
+<style>
+html:has(#worked-example:target){scroll-behavior:auto}
+#worked-example{background:var(--sheet);color:var(--type);font-family:var(--bodyface);scroll-margin-top:1rem;overflow-wrap:anywhere}
+#worked-example .book-in{padding-block:clamp(22px,3vw,38px);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+#worked-example h2{color:inherit;margin:0 0 .5em;font:600 clamp(19px,2vw,25px)/1.4 var(--bookface);letter-spacing:-.01em}
+#worked-example p{margin:.45em 0 0;max-width:76ch;font:400 16px/1.7 var(--bodyface);color:inherit}
+#worked-example .example-note{font-size:14px;color:var(--book-muted)}
+#worked-example details{background:transparent;color:inherit;border:0;margin:6px 0 0;padding:0;box-shadow:none}
+#worked-example summary,#worked-example a{font:600 14px/1.45 var(--bodyface);color:var(--inkmark);cursor:pointer}
+#worked-example summary{display:list-item;min-height:44px;padding:12px 0;list-style:revert}
+#worked-example summary::after{content:none}
+#worked-example .example-refs{display:flex;gap:0 24px;flex-wrap:wrap;margin-top:8px}
+#worked-example a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:4px}
+#worked-example :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+</style>
 </head><body>
 <a class="book-skip" href="#main"><span class="cn-text" lang="zh-CN">跳到正文</span><span class="en-text" lang="en">Skip to content</span></a>
 <header class="book-bar">
@@ -452,6 +467,34 @@ html:lang(en) #field-index {padding-bottom:0}
       <button type="button" class="book-share"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 15l6-6M7 10l-3 3a5 5 0 0 0 7 7l3-3m-4-10 3-3a5 5 0 0 1 7 7l-3 3"/></svg><span class="cn-text" lang="zh-CN">分享链接</span><span class="en-text" lang="en">Share</span></button>
     </div>
   </div>
+  <section id="worked-example" tabindex="-1">
+    <div class="book-in">
+      <div class="cn-text" lang="zh-CN" itemscope itemtype="https://schema.org/Question">
+        <h2 itemprop="name">用 AI 起草周报，哪些材料能交给它？</h2>
+        <div itemprop="suggestedAnswer" itemscope itemtype="https://schema.org/Answer">
+          <p itemprop="text">只用公开的版本说明起草周报，逐条注明出处，交给指定审核人确认。</p>
+          <p class="example-note">不读薪资表。出处不明的改动标为待核实，未获批准不发送。</p>
+        </div>
+        <details><summary>查看模拟输入与出处</summary>
+          <p itemprop="text">手头有公开的版本说明和私人薪资表。周报发出前须由指定人员审批。</p>
+          <div class="example-refs"><a itemprop="citation" href="docs/14-security-and-compliance.html">资料安全检查单</a><a itemprop="citation" href="docs/14-security-and-compliance.md">查看原文</a><a itemprop="citation" href="?lang=en#practice-check">试做英文原题</a><a href="llms.txt">AI 导读</a></div>
+          <p class="example-note">互动原题需要启用脚本。也可直接按以上样例复核，无需登录。</p>
+        </details>
+      </div>
+      <div class="en-text" lang="en" itemscope itemtype="https://schema.org/Question">
+        <h2 itemprop="name">Which files can I use to draft a weekly update?</h2>
+        <div itemprop="suggestedAnswer" itemscope itemtype="https://schema.org/Answer">
+          <p itemprop="text">Use only the public release notes. Cite each change and give the draft to the named reviewer.</p>
+          <p class="example-note">Leave payroll out. Mark unsupported changes as unverified and do not send the draft.</p>
+        </div>
+        <details><summary>Sample inputs and sources</summary>
+          <p itemprop="text">You have public release notes and a private payroll file. A named reviewer must approve the update.</p>
+          <div class="example-refs"><a itemprop="citation" href="docs/14-security-and-compliance.html">Data checklist (ZH)</a><a itemprop="citation" href="docs/14-security-and-compliance.md">Source notes (ZH)</a><a itemprop="citation" href="?lang=en#practice-check">Check your answer</a><a href="llms.txt">AI reading guide</a></div>
+          <p class="example-note">The interactive check requires JavaScript. You can also verify the example above by hand.</p>
+        </details>
+      </div>
+    </div>
+  </section>
   <section class="lessons-en en-text" lang="en" id="field-index">
       <div class="book-in">
         <div>
