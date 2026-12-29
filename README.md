@@ -4,7 +4,7 @@
 
 **普通人未来3年该如何应对**
 
-**AI 时代普通人怎么不被淘汰？** 这是 AI 酋长 Andy 对中国职场 2027—2029 年的判断和应对攻略：30 种常见岗位的 AI 用法，在职、失业、应届、跳槽和管理者分别怎样应对，以及在主业基础上发展第二收入的路径。免费开源。
+**AI 时代普通人怎么不被淘汰？** 这是 AI酋长Andy 对中国职场 2027—2029 年的判断和应对攻略：30 种常见岗位的 AI 用法，在职、失业、应届、跳槽和管理者分别怎样应对，以及在主业基础上发展第二收入的路径。免费开源。
 
 
 这是我对中国职场 2027—2029 年的判断，结合政策、招聘数据、企业应用和多年来做 AI 产品、职业咨询的经历整理。
@@ -15,9 +15,9 @@
 
 **[免费下载 69 页正式 PDF](https://aipmandy.github.io/ai-era-survival-guide/pdf/ai-era-survival-guide.pdf)** · [同源版次与 SHA-256](pdf/edition.json) · [全页自动 QA 报告](pdf/qa-report.json)。PDF 由 12 份已公开 Markdown 生成，自动检查 69 页、99 书签与 158 个链接；人工高清逐页、实体 iOS/Android 与动态政策来源复核尚未最终签收。
 
-> **TL;DR｜一句话**：这是 AI 酋长 Andy 对中国职场 2027—2029 年的判断与应对攻略。适合在职、失业、应届、跳槽者和管理者。它给出 30 种常见岗位的 AI 用法、不同处境的应对方法，以及在主业基础上发展第二收入的路径，免费开源。
+> **TL;DR｜一句话**：这是 AI酋长Andy 对中国职场 2027—2029 年的判断与应对攻略。适合在职、失业、应届、跳槽者和管理者。它给出 30 种常见岗位的 AI 用法、不同处境的应对方法，以及在主业基础上发展第二收入的路径，免费开源。
 >
-> 作者：AI 酋长 Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
+> 作者：AI酋长Andy（[GitHub @AIPMAndy](https://github.com/AIPMAndy) · [X @AIPMAndy](https://x.com/AIPMAndy) · [metaver.vip](https://metaver.vip/)）
 
 ## 快速开始
 
@@ -65,7 +65,7 @@
 
 其中 2027—2029 年职业趋势属于我的条件判断，政策目标和企业应用案例有各自的统计范围。作品、岗位和收入方面，我更看重实际的交付与选择。
 
-**作者 AI 酋长 Andy**
+**作者 AI酋长Andy**
 
 欢迎通过 Issues 提交中国岗位、企业实践和引用资料的更新建议。
 
@@ -115,7 +115,7 @@
 
 ## 作者 / About the author
 
-**AI 酋长 Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 微信 `AIPMAndy`（备注「AI 时代」） · [X @AIPMAndy](https://x.com/AIPMAndy) · [Telegram @AIPMAndy](https://t.me/AIPMAndy) · [个人官网 metaver.vip](https://metaver.vip/)
 
