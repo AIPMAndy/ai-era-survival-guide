@@ -43,7 +43,7 @@ def check() -> None:
             page.get_pixmap(matrix=fitz.Matrix(1.7,1.7), alpha=False).save(
                 PREVIEWS / f"page-{number+1:03d}.png")
     full_text = "\n".join(text_parts)
-    for needle in ("AI 酋长 Andy", "AIPMAndy", "2027", "2028", "2029", "岗位", "来源"):
+    for needle in ("AI酋长Andy", "AIPMAndy", "2027", "2028", "2029", "岗位", "来源"):
         assert needle in full_text, f"Required text lost from PDF: {needle}"
     assert len(full_text) >= 16000, f"Text coverage too small: {len(full_text)}"
     assert links >= 6, f"Insufficient PDF clickable links: {links}"

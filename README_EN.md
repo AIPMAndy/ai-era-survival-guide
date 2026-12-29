@@ -1,6 +1,6 @@
 # AI-Era Career Resilience: A Practical Guide
 
-A Chinese-language, open-source handbook by **AI 酋长 Andy**. Break down your real work tasks, choose a low-risk AI-assisted workflow, measure time and quality, and build an honest portfolio sample. Includes a 7-day starter challenge, 30/90-day plans, 12 prompts, templates, and a standalone offline website.
+A Chinese-language, open-source handbook by **AI酋长Andy**. Break down your real work tasks, choose a low-risk AI-assisted workflow, measure time and quality, and build an honest portfolio sample. Includes a 7-day starter challenge, 30/90-day plans, 12 prompts, templates, and a standalone offline website.
 
 - [Chinese README](README.md) · [Full handbook](GUIDE.md) · [Offline site](index.html)
 - [7-day plan](docs/07-seven-days.md) · [Sources and limitations](docs/SOURCES.md)

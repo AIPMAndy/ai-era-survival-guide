@@ -41,7 +41,7 @@ def local() -> dict:
     graph = json.loads(block.group(1))
     books = [item for item in graph.get("@graph", []) if item.get("@type")=="Book" and item.get("url")==BASE+PDF]
     assert len(books)==1 and books[0]["url"] == BASE+PDF
-    assert books[0]["author"]["name"] == "AI 酋长 Andy"
+    assert books[0]["author"]["name"] == "AI酋长Andy"
     assert books[0]["publisher"]["url"] == "https://www.a6no1.cn/"
     robot = (ROOT/"robots.txt").read_text(encoding="utf-8")
     assert f"Sitemap: {BASE}sitemap.xml" in robot

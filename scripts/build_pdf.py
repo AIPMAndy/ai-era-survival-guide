@@ -40,7 +40,7 @@ INTRO = """<section class="cover">
 <p class="subtitle">2027—2029 中国职场应对攻略</p>
 <p class="lead">30 类岗位的 AI 实操、主业升级、职业风险防线与行动计划。</p>
 <div class="cover-rule"></div>
-<p>作者：AI 酋长 Andy · 星觉科技</p>
+<p>作者：AI酋长Andy · 星觉科技</p>
 <p>微信 AIPMAndy · <a href="https://metaver.vip/">个人官网</a> ·
 <a href="https://www.a6no1.cn/">公司官网</a></p>
 <p><a href="https://metaver.vip/services">职业咨询与 AI 陪跑服务</a> ·
@@ -124,12 +124,12 @@ def build() -> None:
         rendered = markdown.markdown(source, extensions=["tables","fenced_code","toc","sane_lists"])
         rendered = localize_assets(rendered, part)
         sections.append('<div class="section-divider">SOURCE · ' + html.escape(part) + '</div>' + rendered)
-    document = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>AI 时代不被淘汰 · AI 酋长 Andy</title></head><body>' + "\n".join(sections) + '</body></html>'
+    document = '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>AI 时代不被淘汰 · AI酋长Andy</title></head><body>' + "\n".join(sections) + '</body></html>'
     HTML(string=document, base_url=ROOT.as_uri() + "/").write_pdf(str(OUTPUT), stylesheets=[CSS(string=STYLES)], presentational_hints=True, pdf_identifier=fingerprint[:32])
     data = OUTPUT.read_bytes()
     MANIFEST.write_text(json.dumps({
         "title": "AI 时代不被淘汰保姆级攻略",
-        "author": "AI 酋长 Andy",
+        "author": "AI酋长Andy",
         "publisher": "星觉科技",
         "source_files": SOURCES,
         "source_sha256": fingerprint,
