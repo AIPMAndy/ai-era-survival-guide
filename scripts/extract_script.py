@@ -13,7 +13,7 @@ class InlineScripts(HTMLParser):
         if tag != "script":
             return
         attrs = dict(attrs)
-        self.in_script = not attrs.get("src") and attrs.get("type", "").lower() not in ("application/ld+json", "application/json")
+        self.in_script = not attrs.get("src") and attrs.get("type", "").lower() not in ("application/ld+json", "application/json") and attrs.get("data-aw") != "pv-v1"
         self.chunks = []
     def handle_data(self, data):
         if self.in_script:
