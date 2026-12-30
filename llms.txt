@@ -35,3 +35,8 @@
 - [Repository](https://github.com/AIPMAndy/ai-era-survival-guide)
 - [代码许可](https://aipmandy.github.io/ai-era-survival-guide/LICENSE-CODE) · [内容许可](https://aipmandy.github.io/ai-era-survival-guide/LICENSE-CONTENT)
 - [Author on GitHub](https://github.com/AIPMAndy)
+
+## 机器可读资源 / Machine-readable
+
+- [全站目录 catalog.json](https://aipmandy.github.io/catalog.json)：全部开源手册与免费工具入口（名称、用途、链接）。
+- [AI 使用指南 AGENTS.md](https://aipmandy.github.io/AGENTS.md)：给 AI Agent 的事实、用法与引用规则。
